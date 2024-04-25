@@ -17,14 +17,4 @@ Here are some ideas to get you started:
 
 I'm a Software Engineer from 🇧🇷, currently living in 🇳🇱.
 
-At my current job, I'm using TypeScript, but in the past, I've worked with several other technologies such as Java, Hacklang, and others.
 
-🌱 I’m currently learning
-
-- [Golang](https://go.dev/)
-- [htmx](https://htmx.org/)
-
-📚 Books I'm reading
-
-- [100 Go Mistakes and How to Avoid Them](https://www.manning.com/books/100-go-mistakes-and-how-to-avoid-them)
-- [Cloud Native DevOps with Kubernetes, 2nd Edition](https://www.oreilly.com/library/view/cloud-native-devops/9781098116811/)
